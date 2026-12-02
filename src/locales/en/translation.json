@@ -410,6 +410,16 @@
     },
     "publications": [
       {
+        "category": "Mitigation & adaptation",
+        "type": "Article",
+        "title": "Decarbonising and adapting: how to choose measures that serve both pillars",
+        "authors": "Toovalu and adaptation/s",
+        "year": "2026",
+        "publisher": null,
+        "desc": "A company can show an ambitious carbon trajectory… and a plant brought to a halt by the first heatwave. Decarbonisation and adaptation are often run by separate teams, budgets and tools, yet every decision on one pillar affects the other: air-conditioning a warehouse adds to the carbon footprint, rooftop solar panels expose the site to hail and storms. Co-written with Toovalu, this article shows how to assess each measure on both counts (avoided losses in euros, emissions in tonnes of CO₂) to prioritise those that cut both risks and emissions, and avoid maladaptation.",
+        "cta": "Download the article (free)"
+      },
+      {
         "category": "Sites & Infrastructure",
         "type": "White paper",
         "title": "Adapting industrial sites to heatwaves",

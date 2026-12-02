@@ -409,6 +409,16 @@
     },
     "publications": [
       {
+        "category": "Atténuation & adaptation",
+        "type": "Article",
+        "title": "Décarboner et s'adapter : comment choisir les mesures qui servent les deux piliers",
+        "authors": "Toovalu et adaptation/s",
+        "year": "2026",
+        "publisher": null,
+        "desc": "Une entreprise peut afficher une trajectoire carbone ambitieuse… et une usine à l'arrêt dès la première canicule. Décarbonation et adaptation sont souvent pilotées par des équipes, des budgets et des outils distincts, alors que chaque décision prise sur un pilier agit sur l'autre : climatiser un entrepôt alourdit le bilan carbone, des panneaux solaires en toiture exposent le site à la grêle et aux tempêtes. Co-écrit avec Toovalu, cet article montre comment évaluer chaque mesure sur les deux plans (pertes évitées en euros, émissions en tonnes de CO₂) pour prioriser celles qui réduisent à la fois les risques et les émissions, et éviter la maladaptation.",
+        "cta": "Télécharger l'article (gratuit)"
+      },
+      {
         "category": "Sites & infrastructures",
         "type": "Livre blanc",
         "title": "Adaptation des sites industriels aux vagues de chaleur",

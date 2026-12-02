@@ -25,8 +25,13 @@ const ElfsightFeed = () => {
   );
 };
 
+// Typeform de téléchargement de l'article Toovalu × adaptation/s
+const TYPEFORM_TOOVALU = 'https://form.typeform.com/to/zVg6sp7A';
+
 // Visual + link metadata kept in code (don't translate)
+// L'ordre doit correspondre à resources.publications dans les fichiers de traduction.
 const PUBLICATIONS_META = [
+  { ctaLink: TYPEFORM_TOOVALU, external: true, image: '/images/livre-blanc-toovalu.png', accent: '#ABFF00', highlight: true },
   { ctaLink: 'https://form.typeform.com/to/LQhEZDuu?typeform-source=lnkd.in', external: true, image: '/images/livre-blanc.png', accent: '#ABFF00', highlight: true },
   { ctaLink: 'https://cddd.fr/', external: true, image: '/images/C3D-rapport.jpg', accent: '#9DACA9' },
   { ctaLink: 'https://boutique.ladn.eu/', external: true, image: '/images/FBBV.jpg', accent: '#3a7bd5' },
