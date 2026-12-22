@@ -20,6 +20,10 @@
     "col_company": "Entreprise",
     "col_follow": "Suivre",
     "linkedin": "LinkedIn",
+    "privacy": "Politique de confidentialité",
+    "legal_notice": "Mentions légales",
+    "security": "Sécurité",
+    "manage_cookies": "Gérer les cookies",
     "copyright": "© 2026 adaptation/s. Tous droits réservés.",
     "tagline": "Solution de résilience climatique."
   },
@@ -563,7 +567,15 @@
     "email_required": "L'e-mail est requis",
     "invalid_email_format": "Format d'e-mail invalide",
     "message_required": "Le message est requis",
-    "message_too_short": "Le message doit contenir au moins 10 caractères",
-    "captcha_required": "Merci de cocher « Je ne suis pas un robot »"
+    "message_too_short": "Le message doit contenir au moins 10 caractères"
+  },
+  "consent": {
+    "title": "Cookies",
+    "text": "Le fil d'actualités LinkedIn de notre page Actualités est fourni par Elfsight, qui dépose des cookies sur votre appareil. Nous ne l'affichons qu'avec votre accord. Vous pouvez changer d'avis à tout moment avec le lien « Gérer les cookies » en bas de page.",
+    "more": "En savoir plus",
+    "refuse": "Refuser",
+    "accept": "Accepter",
+    "placeholder": "Ce fil LinkedIn est fourni par Elfsight, qui dépose des cookies. Il ne s'affiche qu'avec votre accord.",
+    "show_feed": "Accepter et afficher le fil"
   }
 }

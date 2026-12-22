@@ -1,0 +1,5 @@
+Contact: mailto:support@adaptations.eu
+Expires: 2027-12-20T23:00:00.000Z
+Preferred-Languages: fr, en
+Canonical: https://adaptations.eu/.well-known/security.txt
+Policy: https://adaptations.eu/securite

@@ -20,6 +20,10 @@
     "col_company": "Company",
     "col_follow": "Follow",
     "linkedin": "LinkedIn",
+    "privacy": "Privacy policy",
+    "legal_notice": "Legal notice",
+    "security": "Security",
+    "manage_cookies": "Manage cookies",
     "copyright": "© 2026 adaptation/s. All rights reserved.",
     "tagline": "Climate resilience solution."
   },
@@ -564,7 +568,15 @@
     "email_required": "Email is required",
     "invalid_email_format": "Invalid email format",
     "message_required": "Message is required",
-    "message_too_short": "Message must be at least 10 characters long",
-    "captcha_required": "Please tick \"I'm not a robot\""
+    "message_too_short": "Message must be at least 10 characters long"
+  },
+  "consent": {
+    "title": "Cookies",
+    "text": "The LinkedIn news feed on our News page is provided by Elfsight, which sets cookies on your device. We only display it with your consent. You can change your mind at any time with the “Manage cookies” link at the bottom of the page.",
+    "more": "Learn more",
+    "refuse": "Decline",
+    "accept": "Accept",
+    "placeholder": "This LinkedIn feed is provided by Elfsight, which sets cookies. It is only displayed with your consent.",
+    "show_feed": "Accept and show the feed"
   }
 }

@@ -3,19 +3,34 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
+import { useConsent } from '../components/CookieConsent';
 import './Ressources.css';
 
 const ELFSIGHT_APP_ID = '51655d3d-6cc7-4c14-afd0-3eaa3bba6fce';
 const ELFSIGHT_SCRIPT = 'https://elfsightcdn.com/platform.js';
 
+// Le fil n'est chargé qu'après accord du visiteur (cookies d'Elfsight).
 const ElfsightFeed = () => {
+  const { t } = useTranslation();
+  const { linkedin, accept } = useConsent();
+
   useEffect(() => {
+    if (!linkedin) return;
     if (document.querySelector(`script[src="${ELFSIGHT_SCRIPT}"]`)) return;
     const script = document.createElement('script');
     script.async = true;
     script.src = ELFSIGHT_SCRIPT;
     document.body.appendChild(script);
-  }, []);
+  }, [linkedin]);
+
+  if (!linkedin) {
+    return (
+      <div className="consent-placeholder">
+        <p>{t('consent.placeholder')}</p>
+        <button type="button" className="consent-btn" onClick={accept}>{t('consent.show_feed')}</button>
+      </div>
+    );
+  }
 
   return (
     <div
