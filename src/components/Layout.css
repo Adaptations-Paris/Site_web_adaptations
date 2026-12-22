@@ -316,6 +316,13 @@ ul {
   color: #ABFF00;
 }
 
+.footer-legal {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
 /* ===== RESPONSIVE ===== */
 @media (max-width: 1024px) {
   .header {

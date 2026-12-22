@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { useConsent } from './CookieConsent';
 import './Layout.css';
 
 export const Header = () => {
@@ -94,6 +95,7 @@ export const Header = () => {
 
 export const Footer = () => {
   const { t } = useTranslation();
+  const { reopen } = useConsent();
   return (
     <footer className="footer">
       <div className="footer-grid">
@@ -129,6 +131,12 @@ export const Footer = () => {
 
       <div className="footer-bottom">
         <span>{t('footer.copyright')}</span>
+        <span className="footer-legal">
+          <Link to="/confidentialite">{t('footer.privacy')}</Link>
+          <Link to="/mentions-legales">{t('footer.legal_notice')}</Link>
+          <Link to="/securite">{t('footer.security')}</Link>
+          <button type="button" className="footer-link-btn" onClick={reopen}>{t('footer.manage_cookies')}</button>
+        </span>
         <span>{t('footer.tagline')}</span>
       </div>
     </footer>
